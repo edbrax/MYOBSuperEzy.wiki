@@ -1,0 +1,1 @@
+The FileController class is designed to handle the opening of all the files required by the program, both input and output. 
