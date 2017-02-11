@@ -1,0 +1,7 @@
+The MainWindow class is the user interface. It uses the Qt signal-slot mechanism to respond to clicks on the buttons and setting of the spin boxes. The class has private data members (see MainWindow.h) to store pointers to the files that are opened by the user as well as int variables to store the values set on the spin boxes for Financial Year and Quarter.  
+  
+Two private member functions exist; one checks that the input files have been selected and the Financial Year and Quarter values have been set before allowing the user to attempt to generate the output files. The second private member function provides a common point for the two output files to be generated.  
+  
+The buttons that are used to select the input files instantiate a local function-scoped object of the FileController class, which then manages the opening and returns a pointer to the required files. These pointers are stored for later use by the data output part of the program.  
+  
+The private outputFile() function also instantiates a local function-scoped object of the FileController class to open the output files. Output files do not need to exist prior to opening by the program, and pre-existing files selected for output will be overwritten.
