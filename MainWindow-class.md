@@ -4,4 +4,4 @@ Two private member functions exist; one checks that the input files have been se
   
 The buttons that are used to select the input files instantiate a local function-scoped object of the FileController class, which then manages the opening and returns a pointer to the required files. These pointers are stored for later use by the data output part of the program.  
   
-The private outputFile() function also instantiates a local function-scoped object of the FileController class to open the output files. Output files do not need to exist prior to opening by the program, and pre-existing files selected for output will be overwritten.
+The private outputFile() function also instantiates a local function-scoped object of the FileController class to open the output files. Output files do not need to exist prior to opening by the program, and pre-existing files selected for output will be overwritten. Once the output file is properly opened, the outputFile() function instantiates a local function-scoped object of the DataFormatter class to generate the data to be written into the output files.
