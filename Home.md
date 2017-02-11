@@ -1,4 +1,4 @@
-#Home - MYOBSuperEzy data formatting program.
+#MYOBSuperEzy data formatting program.
 
 Welcome to the MYOBSuperEzy wiki!
 
